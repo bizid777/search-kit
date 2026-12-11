@@ -1,0 +1,8 @@
+.env
+.cache/
+runs/
+__pycache__/
+*.pyc
+results.csv
+NOTES.md
+submissions.jsonl
